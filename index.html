@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PinPilot</title>
+<style>
+  :root {
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #09090b;
+    color: #fafafa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+  }
+  .card {
+    max-width: 640px;
+    width: 100%;
+  }
+  .icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+  }
+  .icon svg { width: 32px; height: 32px; }
+  h1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .tagline {
+    color: #a1a1aa;
+    font-size: 16px;
+    margin: 0 0 32px;
+  }
+  p {
+    line-height: 1.6;
+    color: #d4d4d8;
+    font-size: 15px;
+  }
+  .meta {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    font-size: 13px;
+    color: #71717a;
+  }
+  .meta a { color: #2dd4bf; text-decoration: none; }
+  .meta a:hover { text-decoration: underline; }
+  .badge {
+    display: inline-block;
+    background: rgba(45,212,191,0.1);
+    color: #5eead4;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">
+      <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+        <path d="M256,86 C280,170 280,170 320,221 C371,238 371,238 426,256 C371,274 371,274 320,291 C280,342 280,342 256,426 C232,342 232,342 192,291 C141,274 141,274 86,256 C141,238 141,238 192,221 C232,170 232,170 256,86 Z" fill="#09090b"/>
+      </svg>
+    </div>
+    <span class="badge">Personal project</span>
+    <h1>PinPilot</h1>
+    <p class="tagline">Affiliate opportunity research, built for one person.</p>
+    <p>
+      PinPilot is a personal tool I built for my own use as an Amazon Associate.
+      It helps me research products worth promoting and plan original Pinterest
+      content around them &mdash; turning a product idea into a structured pin
+      (titles, descriptions, keywords, and board ideas) before I post it myself.
+    </p>
+    <p>
+      It is not a public product or service. There is exactly one user: me.
+      It connects to OpenAI for content analysis and, where available, Pinterest's
+      API to ground recommendations in real trend data.
+    </p>
+    <div class="meta">
+      <p style="margin:0;">
+        Privacy policy: <a href="https://gist.github.com/elcomparob111/a3980e2ea2eaa408934aceeddc1b8494" target="_blank" rel="noopener">view here</a>
+        &nbsp;&middot;&nbsp; Contact: dropship222@icloud.com
+      </p>
+    </div>
+  </div>
+</body>
+</html>
